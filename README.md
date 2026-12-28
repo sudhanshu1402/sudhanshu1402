@@ -1,12 +1,14 @@
 <picture><source media="(max-width: 480px)" srcset="assets/profile/banner-narrow.svg"><source media="(max-width: 1070px)" srcset="assets/profile/banner-mid.svg"><img width="100%" src="assets/profile/banner.svg" alt="Sudhanshu Singh · Backend developer. I build backends that keep working when everything around them doesn’t. Node.js and TypeScript."></picture>
 
-<p align="center"><a href="mailto:sudhanshusingh1402@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/sudhanshusingh1402/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://sudhanshu1402.github.io/">Portfolio</a></p>
+<p align="center"><a href="mailto:sudhanshusingh1402@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/sudhanshusingh1402/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://sudhanshu1402.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://sudhanshu1402.github.io/Sudhanshu-Singh.pdf">Résumé</a></p>
 
 At **Testlify**, I build APIs and background jobs with Node.js, TypeScript, MongoDB, Redis and BullMQ.
 
 A slow list API had the right indexes. I sped it up by giving MongoDB less data to sort in memory. [Compare two sorts on synthetic data](https://sudhanshu1402.github.io/#lab).
 
 **[Run Keel in your browser](https://sudhanshu1402.github.io/studio/#play)** · [See what happened in 1,000 worker crashes](https://sudhanshu1402.github.io/recovery/) · [Watch in 60 seconds](https://sudhanshu1402.github.io/recovery/#film)
+
+[Engineering notes](https://sudhanshu1402.github.io/#writing) · [Why a restarted worker has to wait](https://sudhanshu1402.github.io/notes/leases/)
 
 ## Open source
 

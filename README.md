@@ -1,44 +1,61 @@
-<img src="assets/mumbai.svg" width="100%" alt="Sudhanshu Singh, Backend Developer in Mumbai. Node.js, TypeScript, Redis, BullMQ, MongoDB and OpenTelemetry." />
+<picture><source media="(max-width: 480px)" srcset="assets/profile/banner-narrow.svg"><source media="(max-width: 1070px)" srcset="assets/profile/banner-mid.svg"><img width="100%" src="assets/profile/banner.svg" alt="Sudhanshu Singh · Backend developer. I build backends that keep working when everything around them doesn’t. Node.js and TypeScript."></picture>
 
-<p align="center"><a href="mailto:sudhanshusingh1402@gmail.com"><b>Email Sudhanshu</b></a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/sudhanshusingh1402/">LinkedIn</a> &nbsp; / &nbsp; <a href="https://sudhanshu1402.github.io/">Portfolio</a></p>
+<p align="center"><a href="mailto:sudhanshusingh1402@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/sudhanshusingh1402/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://sudhanshu1402.github.io/">Portfolio</a></p>
 
-I build **Node.js and TypeScript services for multi-tenant SaaS**. I started in data analysis. These days, the question I keep coming back to is how much work a single request makes the database do.
+At **Testlify**, I build APIs and background jobs with Node.js, TypeScript, MongoDB, Redis and BullMQ.
 
-On one slow endpoint, MongoDB was sorting entire documents in memory. The indexes were there. The fix was to make the sort carry less data.
+A slow list API had the right indexes. I sped it up by giving MongoDB less data to sort in memory.
 
-## 02 &nbsp; / &nbsp; Pick a project
+## Open source
 
-<a href="https://github.com/sudhanshu1402/keel"><img width="32%" src="assets/keel-pass.svg" alt="@sudhanshu1402/keel • Resume a TypeScript workflow after a crash" /></a> <a href="https://github.com/sudhanshu1402/receipts"><img width="32%" src="assets/receipts-pass.svg" alt="@sudhanshu1402/receipts • Check what an AI agent actually ran" /></a> <a href="https://github.com/sudhanshu1402/nocap"><img width="32%" src="assets/nocap-pass.svg" alt="@sudhanshu1402/nocap • Review commands before they run" /></a>
+<p><a href="https://github.com/sudhanshu1402/keel"><picture><source media="(max-width: 480px)" srcset="assets/profile/keel-narrow.svg"><source media="(max-width: 1070px)" srcset="assets/profile/keel-mid.svg"><img width="100%" src="assets/profile/keel.svg" alt="keel · Durable workflows for TypeScript. Resume from a saved step."></picture></a></p>
 
-<p align="center">On npm &nbsp; / &nbsp; <a href="https://www.npmjs.com/package/@sudhanshu1402/keel">@sudhanshu1402/keel</a> · <a href="https://www.npmjs.com/package/@sudhanshu1402/receipts">@sudhanshu1402/receipts</a> · <a href="https://www.npmjs.com/package/@sudhanshu1402/nocap">@sudhanshu1402/nocap</a></p>
+In [keel’s recovery test](https://github.com/sudhanshu1402/keel/blob/1221c142d94919275a99a623e8c5dcb0840f7895/tests/recovery.test.ts#L43-L81), one process crashes after a mock charge. Another ships the order without charging twice.
 
-## 03 &nbsp; / &nbsp; Follow a request
-
-Four reference projects. Each link drops you into the file where a decision happens.
-
-🟠 **Sign in**　[Which identity provider belongs to this tenant?](https://github.com/sudhanshu1402/enterprise-auth-stack/blob/main/src/secrets.ts)
-
-🟠 **Write**　[Does this record belong in the requested region?](https://github.com/sudhanshu1402/multi-region-mongo-patterns/blob/main/src/residency.ts)
-
-🟢 **Queue**　[Which job should the worker pick up first?](https://github.com/sudhanshu1402/distributed-queue-engine/blob/main/src/queue/producer.ts)
-
-🟡 **Trace**　[Which request produced this log line?](https://github.com/sudhanshu1402/otel-sdk-node/blob/main/src/trace-format.ts)
-
-## 04 &nbsp; / &nbsp; Field notes
-
-I built a Chargebee to HubSpot renewal pipeline with a lock per subscription and idempotent updates. The interesting part is why you need both. A lock stops two workers updating the same subscription at once. A retry can still arrive after the lock is released.
+<p align="center"><a href="https://github.com/sudhanshu1402/receipts"><picture><source media="(max-width: 480px)" srcset="assets/profile/receipts-narrow.svg"><source media="(max-width: 1070px)" srcset="assets/profile/receipts-mid.svg"><img width="49%" src="assets/profile/receipts.svg" alt="receipts · Match an AI agent’s claims to the commands it ran."></picture></a> <a href="https://github.com/sudhanshu1402/nocap"><picture><source media="(max-width: 480px)" srcset="assets/profile/nocap-narrow.svg"><source media="(max-width: 1070px)" srcset="assets/profile/nocap-mid.svg"><img width="49%" src="assets/profile/nocap.svg" alt="nocap · Review risky actions before Claude Code runs them."></picture></a></p>
 
 <details>
-<summary><a name="the-last-ferry-out-of-mumbai"></a><strong>The last ferry out of Mumbai</strong> · A retry puzzle</summary>
+<summary><strong>Source, tests and npm</strong></summary>
 
-Imagine a ferry booking app. A passenger has one ticket and two debit alerts. The workers never ran at the same time. How did it happen?
+**[keel](https://github.com/sudhanshu1402/keel/blob/1221c142d94919275a99a623e8c5dcb0840f7895/src/runtime.ts#L314)** · [Crash recovery](https://github.com/sudhanshu1402/keel/blob/1221c142d94919275a99a623e8c5dcb0840f7895/tests/recovery.test.ts#L43-L81) · [npm](https://www.npmjs.com/package/@sudhanshu1402/keel)
+
+**[receipts](https://github.com/sudhanshu1402/receipts/blob/e0e1291a14e9ac56a7d41062416a0891c0e924d4/src/analyze.js)** · [Claim check](https://github.com/sudhanshu1402/receipts/blob/e0e1291a14e9ac56a7d41062416a0891c0e924d4/tests/analyze.test.js#L12-L18) · [npm](https://www.npmjs.com/package/@sudhanshu1402/receipts)
+
+**[nocap](https://github.com/sudhanshu1402/nocap/blob/915bf482ce6d697a10fa01adaf82a382769bdbab/src/permission/riskClassifier.ts)** · [Risk check](https://github.com/sudhanshu1402/nocap/blob/915bf482ce6d697a10fa01adaf82a382769bdbab/test/riskClassifier.test.ts#L26-L30) · [npm](https://www.npmjs.com/package/@sudhanshu1402/nocap)
+
+</details>
+
+## Reference builds
+
+**[Redis + BullMQ](https://github.com/sudhanshu1402/distributed-queue-engine)** · If shutdown stalls, the worker exits with an error.
+
+**[MongoDB](https://github.com/sudhanshu1402/multi-region-mongo-patterns)** · Reject writes outside the tenant’s region.
+
+**[SAML + SCIM](https://github.com/sudhanshu1402/enterprise-auth-stack)** · Map sign-in groups to roles and provision users.
+
+**[OpenTelemetry](https://github.com/sudhanshu1402/otel-sdk-node)** · Attach trace and span IDs to Pino logs.
 
 <details>
-<summary>Read the timeline</summary>
+<summary>Code, tests and design notes</summary>
 
-The first worker charged the passenger and crashed before saving the result. The lock expired. The next worker saw an unfinished booking and charged again.
+[Worker shutdown](https://github.com/sudhanshu1402/distributed-queue-engine/blob/616013262be0506e7c6be5382a8af083404c2ca8/src/worker/shutdown.ts) · [Test](https://github.com/sudhanshu1402/distributed-queue-engine/blob/616013262be0506e7c6be5382a8af083404c2ca8/src/__tests__/shutdown.test.ts#L23-L31)
 
-For a payment provider that supports idempotency, reuse the same key for every retry of that payment within the provider’s retention window. [See the replay guarantee in @sudhanshu1402/keel](https://github.com/sudhanshu1402/keel#delivery-guarantee).
+[Region checks](https://github.com/sudhanshu1402/multi-region-mongo-patterns/blob/5f7b25b61c659e3c96bd5b5a6d9dc06cc12d6b7f/src/residency.ts) · [Test](https://github.com/sudhanshu1402/multi-region-mongo-patterns/blob/5f7b25b61c659e3c96bd5b5a6d9dc06cc12d6b7f/tests/residency.test.ts#L21-L34)
+
+[Role mapping](https://github.com/sudhanshu1402/enterprise-auth-stack/blob/e90f3a8635cb9064868b719b17a8f3bca02a0b89/src/auth/saml.ts) · [Test](https://github.com/sudhanshu1402/enterprise-auth-stack/blob/e90f3a8635cb9064868b719b17a8f3bca02a0b89/tests/saml.test.ts#L56-L69)
+
+[Trace IDs](https://github.com/sudhanshu1402/otel-sdk-node/blob/759ab5d731f726b814bd91fa31dfdc98f8100723/src/trace-format.ts) · [Test](https://github.com/sudhanshu1402/otel-sdk-node/blob/759ab5d731f726b814bd91fa31dfdc98f8100723/tests/trace-format.test.ts#L32-L45)
+
+[System design notes](https://sudhanshu1402.github.io/system-design-portal/)
 
 </details>
-</details>
+
+## How I work
+
+**Boring tools first.** Novelty is a cost you pay at 3 a.m.
+
+**Design for retries.** I built a pipeline that syncs renewals from Chargebee to HubSpot. A lock per subscription prevents overlapping updates. Idempotent writes make retries safe.
+
+**Make failures visible.** I built health checks inside an OpenTelemetry SDK to pinpoint failing external services.
+
+[sudhanshusingh1402@gmail.com](mailto:sudhanshusingh1402@gmail.com)

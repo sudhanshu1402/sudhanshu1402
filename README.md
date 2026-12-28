@@ -6,9 +6,11 @@ At **Testlify**, I build APIs and background jobs with Node.js, TypeScript, Mong
 
 A slow list API had the right indexes. I sped it up by giving MongoDB less data to sort in memory. [Compare two sorts on synthetic data](https://sudhanshu1402.github.io/#lab).
 
+**[Run Keel in your browser](https://sudhanshu1402.github.io/studio/#play)** · [See what happened in 1,000 worker crashes](https://sudhanshu1402.github.io/recovery/) · [Watch in 60 seconds](https://sudhanshu1402.github.io/recovery/#film)
+
 ## Open source
 
-<p><a href="https://github.com/sudhanshu1402/keel"><picture><source media="(max-width: 480px)" srcset="assets/profile/keel-narrow.svg"><source media="(max-width: 1070px)" srcset="assets/profile/keel-mid.svg"><img width="100%" src="assets/profile/keel.svg" alt="keel · Durable workflows for TypeScript. Resume from a saved step."></picture></a></p>
+<p><a href="https://sudhanshu1402.github.io/studio/#play"><picture><source media="(max-width: 480px)" srcset="assets/profile/keel-narrow.svg"><source media="(max-width: 1070px)" srcset="assets/profile/keel-mid.svg"><img width="100%" src="assets/profile/keel.svg" alt="keel · Durable workflows for TypeScript. Resume from a saved step."></picture></a></p>
 
 In [keel’s recovery test](https://github.com/sudhanshu1402/keel/blob/1221c142d94919275a99a623e8c5dcb0840f7895/tests/recovery.test.ts#L43-L81), one process crashes after a mock charge. Another ships the order without charging twice.
 

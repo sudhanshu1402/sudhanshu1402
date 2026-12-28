@@ -4,13 +4,15 @@
 
 At **Testlify**, I build APIs and background jobs with Node.js, TypeScript, MongoDB, Redis and BullMQ.
 
-A slow list API had the right indexes. I sped it up by giving MongoDB less data to sort in memory.
+A slow list API had the right indexes. I sped it up by giving MongoDB less data to sort in memory. [Compare two sorts on synthetic data](https://sudhanshu1402.github.io/#lab).
 
 ## Open source
 
 <p><a href="https://github.com/sudhanshu1402/keel"><picture><source media="(max-width: 480px)" srcset="assets/profile/keel-narrow.svg"><source media="(max-width: 1070px)" srcset="assets/profile/keel-mid.svg"><img width="100%" src="assets/profile/keel.svg" alt="keel · Durable workflows for TypeScript. Resume from a saved step."></picture></a></p>
 
 In [keel’s recovery test](https://github.com/sudhanshu1402/keel/blob/1221c142d94919275a99a623e8c5dcb0840f7895/tests/recovery.test.ts#L43-L81), one process crashes after a mock charge. Another ships the order without charging twice.
+
+**[Choose where keel crashes](https://sudhanshu1402.github.io/#demo/keel)** · [Check a claim with receipts](https://sudhanshu1402.github.io/#demo/receipts) · [Review a command with nocap](https://sudhanshu1402.github.io/#demo/nocap)
 
 <p align="center"><a href="https://github.com/sudhanshu1402/receipts"><picture><source media="(max-width: 480px)" srcset="assets/profile/receipts-narrow.svg"><source media="(max-width: 1070px)" srcset="assets/profile/receipts-mid.svg"><img width="49%" src="assets/profile/receipts.svg" alt="receipts · Match an AI agent’s claims to the commands it ran."></picture></a> <a href="https://github.com/sudhanshu1402/nocap"><picture><source media="(max-width: 480px)" srcset="assets/profile/nocap-narrow.svg"><source media="(max-width: 1070px)" srcset="assets/profile/nocap-mid.svg"><img width="49%" src="assets/profile/nocap.svg" alt="nocap · Review risky actions before Claude Code runs them."></picture></a></p>
 
@@ -27,13 +29,15 @@ In [keel’s recovery test](https://github.com/sudhanshu1402/keel/blob/1221c142d
 
 ## Reference builds
 
-**[Redis + BullMQ](https://github.com/sudhanshu1402/distributed-queue-engine)** · If shutdown stalls, the worker exits with an error.
+**[Redis + BullMQ](https://github.com/sudhanshu1402/distributed-queue-engine)** · If shutdown stalls, the worker exits with an error. [Try demo](https://sudhanshu1402.github.io/#demo/distributed-queue-engine)
 
-**[MongoDB](https://github.com/sudhanshu1402/multi-region-mongo-patterns)** · Reject writes outside the tenant’s region.
+**[MongoDB](https://github.com/sudhanshu1402/multi-region-mongo-patterns)** · Reject writes outside the tenant’s region. [Try demo](https://sudhanshu1402.github.io/#demo/multi-region-mongo-patterns)
 
-**[SAML + SCIM](https://github.com/sudhanshu1402/enterprise-auth-stack)** · Map sign-in groups to roles and provision users.
+**[SAML + SCIM](https://github.com/sudhanshu1402/enterprise-auth-stack)** · Map sign-in groups to roles and provision users. [Try demo](https://sudhanshu1402.github.io/#demo/enterprise-auth-stack)
 
-**[OpenTelemetry](https://github.com/sudhanshu1402/otel-sdk-node)** · Attach trace and span IDs to Pino logs.
+**[OpenTelemetry](https://github.com/sudhanshu1402/otel-sdk-node)** · Attach trace and span IDs to Pino logs. [Try demo](https://sudhanshu1402.github.io/#demo/otel-sdk-node)
+
+**[LLM assessment pipeline](https://github.com/sudhanshu1402/llm-assessment-pipeline)** · Check a model’s answer against a schema before storing it. [Try demo](https://sudhanshu1402.github.io/#demo/llm-assessment-pipeline)
 
 <details>
 <summary>Code, tests and design notes</summary>

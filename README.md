@@ -2,13 +2,15 @@
 
 <p align="center"><a href="mailto:sudhanshusingh1402@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/sudhanshusingh1402/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://sudhanshu1402.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://sudhanshu1402.github.io/Sudhanshu-Singh.pdf">Résumé</a></p>
 
-At **Testlify**, I build APIs and background jobs with Node.js, TypeScript, MongoDB, Redis and BullMQ.
+I build backends that recover. At **Testlify**, I work on APIs and background jobs with Node.js, TypeScript, MongoDB, Redis and BullMQ.
+
+**[Crash a worker after a write](https://sudhanshu1402.github.io/failure-lab/)** · [Check an AI agent’s claim](https://sudhanshu1402.github.io/failure-lab/#agents) · [Explore five system designs](https://sudhanshu1402.github.io/system-design-portal/)
 
 A slow list API had the right indexes. I sped it up by giving MongoDB less data to sort in memory. [Compare two sorts on synthetic data](https://sudhanshu1402.github.io/#lab).
 
 **[Run Keel in your browser](https://sudhanshu1402.github.io/studio/#play)** · [See what happened in 1,000 worker crashes](https://sudhanshu1402.github.io/recovery/) · [Watch in 60 seconds](https://sudhanshu1402.github.io/recovery/#film)
 
-[Engineering notes](https://sudhanshu1402.github.io/#writing) · [Why a restarted worker has to wait](https://sudhanshu1402.github.io/notes/leases/)
+[Engineering notes](https://sudhanshu1402.github.io/#writing) · [Projects Playground](https://sudhanshu1402.github.io/playground/) · [Pulse status](https://pulse-status.sudhanshusingh1402.workers.dev/)
 
 ## Open source
 
@@ -54,7 +56,7 @@ In [keel’s recovery test](https://github.com/sudhanshu1402/keel/blob/1221c142d
 
 [Trace IDs](https://github.com/sudhanshu1402/otel-sdk-node/blob/759ab5d731f726b814bd91fa31dfdc98f8100723/src/trace-format.ts) · [Test](https://github.com/sudhanshu1402/otel-sdk-node/blob/759ab5d731f726b814bd91fa31dfdc98f8100723/tests/trace-format.test.ts#L32-L45)
 
-[System design notes](https://sudhanshu1402.github.io/system-design-portal/)
+[Why 260 jobs produced 264 writes](https://sudhanshu1402.github.io/notes/delivery/) · [When a failed command counts as success](https://sudhanshu1402.github.io/notes/claims/)
 
 </details>
 
